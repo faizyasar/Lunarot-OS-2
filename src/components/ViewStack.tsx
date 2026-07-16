@@ -41,7 +41,7 @@ export function ViewStack({ views, cardWidth = 900, cardHeight = 650 }: { views:
         }
     }
 
-    const transition = { type: "spring", stiffness: 60, damping: 20, mass: 1.5 }
+    const transition = { type: "spring" as const, stiffness: 60, damping: 20, mass: 1.5 }
 
     const getCardStyle = (index: number) => {
         const totalCards = cards.length
